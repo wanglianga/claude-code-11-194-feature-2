@@ -468,7 +468,22 @@ summary:focus-visible {
   margin: 0;
   font-size: 0.72rem;
   color: #8a8794;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+}
+
+.seam-entry-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.seam-entry-link:hover {
+  text-decoration: underline;
 }
 
 /* ---------- 窄屏 / 平板 ---------- */
@@ -553,4 +568,191 @@ summary:focus-visible {
   .veil-spinner {
     animation: none;
   }
+}
+
+/* ---------- 沿缝检查页 ---------- */
+
+.seam-app {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 6px 12px 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.seam-header h1 {
+  margin: 0;
+  font-size: 1.08rem;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.seam-subtitle {
+  margin: 1px 0 0;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+
+.seam-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  padding: 4px 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.seam-toolbar .btn {
+  padding: 4px 10px;
+}
+
+.seam-offset-field {
+  flex: 1 1 200px;
+  min-width: 180px;
+}
+
+#offset {
+  flex: 1 1 auto;
+  min-width: 120px;
+  accent-color: var(--accent);
+}
+
+.seam-offset-value {
+  min-width: 34px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.seam-status {
+  display: block;
+  min-height: 1.1em;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.seam-status[data-pending-only='true'] {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.seam-canvas-wrap {
+  position: relative;
+  width: 480px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+#cloth {
+  display: block;
+  width: 480px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 576 / 420;
+  background: var(--canvas-bg);
+  image-rendering: pixelated;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+}
+
+.seam-canvas-caption {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+  margin-top: 1px;
+}
+
+/* 区间与已签记录并排，保证 800×680 首屏同时可见。 */
+.seam-lower {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.seam-bands,
+.seam-history {
+  flex: 1 1 0;
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 4px 10px 6px;
+}
+
+.seam-bands h2,
+.seam-history h2 {
+  margin: 0 0 3px;
+  font-size: 0.86rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#bands,
+#seam-history {
+  margin: 0;
+  padding-left: 18px;
+  max-height: 104px;
+  overflow-y: auto;
+  font-size: 0.74rem;
+  line-height: 1.4;
+}
+
+.seam-band-mismatch {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.seam-band-pending {
+  color: #8a6a1f;
+  font-weight: 600;
+}
+
+.seam-history-item {
+  border: none;
+  background: none;
+  padding: 1px 0;
+  cursor: pointer;
+  color: var(--accent);
+  text-align: left;
+  font-size: 0.74rem;
+}
+
+.seam-history-item:hover {
+  text-decoration: underline;
+}
+
+.seam-receipt {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.66rem;
+  color: var(--ink-soft);
+  word-break: break-all;
+  max-height: 46px;
+  overflow-y: auto;
+}
+
+.seam-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+}
+
+.seam-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.seam-footer a:hover {
+  text-decoration: underline;
 }

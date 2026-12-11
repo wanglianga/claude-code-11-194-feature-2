@@ -348,7 +348,12 @@ export default function App() {
       <PerfPanel />
 
       <footer className="app-footer">
-        全部样布为合成织机试织记录；签认与上次位置仅保存在本机浏览器（localStorage），刷新或重开页面后可恢复。
+        <a href="seam.html" className="seam-entry-link">
+          沿缝检查 →
+        </a>
+        <span>
+          全部样布为合成织机试织记录；签认与上次位置仅保存在本机浏览器（localStorage），刷新或重开页面后可恢复。
+        </span>
       </footer>
     </div>
   );

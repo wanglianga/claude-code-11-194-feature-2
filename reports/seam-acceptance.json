@@ -1,0 +1,946 @@
+{
+  "generatedAt": "2026-12-11T08:26:02.206Z",
+  "conditions": {
+    "viewport": {
+      "width": 800,
+      "height": 680
+    },
+    "emptyCache": "全新 BrowserContext + Network.clearBrowserCache",
+    "cpuThrottlingRate": 4,
+    "downloadThroughputBps": 4194304,
+    "downloadThroughputMiBps": 4,
+    "latencyMs": 100,
+    "browserExecutable": "/home/node/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "playwright": "1.65.1",
+    "limits": {
+      "coldOrFlipMs": 1350,
+      "trialMs": 250
+    }
+  },
+  "pageErrors": [],
+  "result": {
+    "coldOpenMs": 1184,
+    "flipMs": 337,
+    "switchMs": 274,
+    "maxTrialWait": 62.4,
+    "trialResults": [
+      {
+        "move": 5,
+        "dir": "up",
+        "elapsedMs": 79,
+        "ready": true
+      },
+      {
+        "move": 6,
+        "dir": "up",
+        "elapsedMs": 65,
+        "ready": true
+      },
+      {
+        "move": 7,
+        "dir": "up",
+        "elapsedMs": 85,
+        "ready": true
+      },
+      {
+        "move": 8,
+        "dir": "up",
+        "elapsedMs": 84,
+        "ready": true
+      },
+      {
+        "move": 9,
+        "dir": "up",
+        "elapsedMs": 79,
+        "ready": true
+      },
+      {
+        "move": 10,
+        "dir": "up",
+        "elapsedMs": 58,
+        "ready": true
+      },
+      {
+        "move": 11,
+        "dir": "up",
+        "elapsedMs": 62,
+        "ready": true
+      },
+      {
+        "move": 12,
+        "dir": "up",
+        "elapsedMs": 69,
+        "ready": true
+      },
+      {
+        "move": 11,
+        "dir": "down",
+        "elapsedMs": 74,
+        "ready": true
+      },
+      {
+        "move": 10,
+        "dir": "down",
+        "elapsedMs": 84,
+        "ready": true
+      },
+      {
+        "move": 9,
+        "dir": "down",
+        "elapsedMs": 80,
+        "ready": true
+      },
+      {
+        "move": 8,
+        "dir": "down",
+        "elapsedMs": 91,
+        "ready": true
+      },
+      {
+        "move": 7,
+        "dir": "down",
+        "elapsedMs": 63,
+        "ready": true
+      },
+      {
+        "move": 6,
+        "dir": "down",
+        "elapsedMs": 50,
+        "ready": true
+      },
+      {
+        "move": 5,
+        "dir": "down",
+        "elapsedMs": 47,
+        "ready": true
+      },
+      {
+        "move": 4,
+        "dir": "down",
+        "elapsedMs": 42,
+        "ready": true
+      }
+    ],
+    "bandsA4": [
+      {
+        "kind": "mismatch",
+        "start": 340,
+        "end": 359
+      },
+      {
+        "kind": "pending",
+        "start": 360,
+        "end": 374
+      },
+      {
+        "kind": "mismatch",
+        "start": 375,
+        "end": 391
+      },
+      {
+        "kind": "pending",
+        "start": 1020,
+        "end": 1023
+      }
+    ],
+    "bandsB7": [
+      {
+        "kind": "pending",
+        "start": 0,
+        "end": 166
+      },
+      {
+        "kind": "mismatch",
+        "start": 167,
+        "end": 1023
+      }
+    ],
+    "bandsC": [
+      {
+        "kind": "pending",
+        "start": 0,
+        "end": 1023
+      }
+    ],
+    "stored": [
+      {
+        "id": "1fcdbf00-8bde-46fe-8224-f50f4e78970e",
+        "design": "A",
+        "face": "front",
+        "move": 4,
+        "compared": 250786,
+        "errors": 0,
+        "readyRows": 1005,
+        "bands": [
+          {
+            "kind": "mismatch",
+            "start": 340,
+            "end": 359
+          },
+          {
+            "kind": "pending",
+            "start": 360,
+            "end": 374
+          },
+          {
+            "kind": "mismatch",
+            "start": 375,
+            "end": 391
+          },
+          {
+            "kind": "pending",
+            "start": 1020,
+            "end": 1023
+          }
+        ],
+        "signedAt": 1796977560931
+      }
+    ],
+    "metrics": {
+      "firstReadyMs": 197.5,
+      "pictures": 29,
+      "phases": [
+        {
+          "phase": "cold-open",
+          "design": "A",
+          "face": "front",
+          "move": 0,
+          "imagingWaitMs": 197.5,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 55,
+          "at": 628.6000000000931
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 66.4,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 38.7,
+          "at": 1294.6000000000931
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 5,
+          "imagingWaitMs": 49.3,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 43.7,
+          "at": 1690.6000000000931
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 6,
+          "imagingWaitMs": 45.5,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 41.4,
+          "at": 1759.2000000001863
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 7,
+          "imagingWaitMs": 62.4,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 56.3,
+          "at": 1840.8999999999069
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 8,
+          "imagingWaitMs": 48.9,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 35.5,
+          "at": 1914.1000000000931
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 9,
+          "imagingWaitMs": 40.9,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 32.2,
+          "at": 1989.7000000001863
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 10,
+          "imagingWaitMs": 37.1,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 33.3,
+          "at": 2066.100000000093
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 11,
+          "imagingWaitMs": 39.6,
+          "recomparedCells": 249055,
+          "reused": false,
+          "paintMs": 29.4,
+          "at": 2124.2999999998137
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 12,
+          "imagingWaitMs": 41.6,
+          "recomparedCells": 248808,
+          "reused": false,
+          "paintMs": 27.1,
+          "at": 2192.2999999998137
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 11,
+          "imagingWaitMs": 50.9,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 45.4,
+          "at": 2267.399999999907
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 10,
+          "imagingWaitMs": 39.1,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 36,
+          "at": 2337.7999999998137
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 9,
+          "imagingWaitMs": 58.5,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 54.5,
+          "at": 2434.100000000093
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 8,
+          "imagingWaitMs": 54.3,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 51.3,
+          "at": 2508.7000000001863
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 7,
+          "imagingWaitMs": 40.4,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 35.4,
+          "at": 2587.7000000001863
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 6,
+          "imagingWaitMs": 33,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 30.4,
+          "at": 2640.899999999907
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 5,
+          "imagingWaitMs": 30.4,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 27.4,
+          "at": 2689
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 25.7,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 21,
+          "at": 2731.7999999998137
+        },
+        {
+          "phase": "flip",
+          "design": "A",
+          "face": "back",
+          "move": 4,
+          "imagingWaitMs": 84,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 55,
+          "at": 2951.7999999998137
+        },
+        {
+          "phase": "batch-switch",
+          "design": "B",
+          "face": "back",
+          "move": 4,
+          "imagingWaitMs": 163.6,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 112.7,
+          "at": 3437.899999999907
+        },
+        {
+          "phase": "flip",
+          "design": "B",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 85.9,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 74.3,
+          "at": 3686.2999999998137
+        },
+        {
+          "phase": "trial",
+          "design": "B",
+          "face": "front",
+          "move": -7,
+          "imagingWaitMs": 42.1,
+          "recomparedCells": 235461,
+          "reused": false,
+          "paintMs": 30.8,
+          "at": 3780.7999999998137
+        },
+        {
+          "phase": "batch-switch",
+          "design": "C",
+          "face": "front",
+          "move": -7,
+          "imagingWaitMs": 89.1,
+          "recomparedCells": 112922,
+          "reused": false,
+          "paintMs": 26.1,
+          "at": 4065.2999999998137
+        },
+        {
+          "phase": "batch-switch",
+          "design": "A",
+          "face": "front",
+          "move": -7,
+          "imagingWaitMs": 74.4,
+          "recomparedCells": 249055,
+          "reused": false,
+          "paintMs": 33.5,
+          "at": 4412.399999999907
+        },
+        {
+          "phase": "trial",
+          "design": "A",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 30,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 18.5,
+          "at": 4465.600000000093
+        },
+        {
+          "phase": "batch-switch",
+          "design": "B",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 80,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 36,
+          "at": 4929.799999999814
+        },
+        {
+          "phase": "flip",
+          "design": "B",
+          "face": "back",
+          "move": 4,
+          "imagingWaitMs": 45.1,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 34,
+          "at": 5166.200000000186
+        },
+        {
+          "phase": "trial",
+          "design": "B",
+          "face": "back",
+          "move": 2,
+          "imagingWaitMs": 37.8,
+          "recomparedCells": 235166,
+          "reused": false,
+          "paintMs": 27.9,
+          "at": 5283.299999999814
+        },
+        {
+          "phase": "batch-switch",
+          "design": "A",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 45.5,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 19.2,
+          "at": 5577
+        }
+      ],
+      "cold": [
+        {
+          "design": "A",
+          "face": "front",
+          "move": 0,
+          "imagingWaitMs": 197.5,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 55
+        }
+      ],
+      "trial": [
+        {
+          "design": "A",
+          "face": "front",
+          "move": 5,
+          "imagingWaitMs": 49.3,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 43.7
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 6,
+          "imagingWaitMs": 45.5,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 41.4
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 7,
+          "imagingWaitMs": 62.4,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 56.3
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 8,
+          "imagingWaitMs": 48.9,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 35.5
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 9,
+          "imagingWaitMs": 40.9,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 32.2
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 10,
+          "imagingWaitMs": 37.1,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 33.3
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 11,
+          "imagingWaitMs": 39.6,
+          "recomparedCells": 249055,
+          "reused": false,
+          "paintMs": 29.4
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 12,
+          "imagingWaitMs": 41.6,
+          "recomparedCells": 248808,
+          "reused": false,
+          "paintMs": 27.1
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 11,
+          "imagingWaitMs": 50.9,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 45.4
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 10,
+          "imagingWaitMs": 39.1,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 36
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 9,
+          "imagingWaitMs": 58.5,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 54.5
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 8,
+          "imagingWaitMs": 54.3,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 51.3
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 7,
+          "imagingWaitMs": 40.4,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 35.4
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 6,
+          "imagingWaitMs": 33,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 30.4
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 5,
+          "imagingWaitMs": 30.4,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 27.4
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 25.7,
+          "recomparedCells": 0,
+          "reused": true,
+          "paintMs": 21
+        }
+      ],
+      "flip": [
+        {
+          "design": "A",
+          "face": "back",
+          "move": 4,
+          "imagingWaitMs": 84,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 55
+        },
+        {
+          "design": "B",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 85.9,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 74.3
+        },
+        {
+          "design": "B",
+          "face": "back",
+          "move": 4,
+          "imagingWaitMs": 45.1,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 34
+        }
+      ],
+      "batchSwitch": [
+        {
+          "design": "B",
+          "face": "back",
+          "move": 4,
+          "imagingWaitMs": 163.6,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 112.7
+        },
+        {
+          "design": "C",
+          "face": "front",
+          "move": -7,
+          "imagingWaitMs": 89.1,
+          "recomparedCells": 112922,
+          "reused": false,
+          "paintMs": 26.1
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": -7,
+          "imagingWaitMs": 74.4,
+          "recomparedCells": 249055,
+          "reused": false,
+          "paintMs": 33.5
+        },
+        {
+          "design": "B",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 80,
+          "recomparedCells": 234870,
+          "reused": false,
+          "paintMs": 36
+        },
+        {
+          "design": "A",
+          "face": "front",
+          "move": 4,
+          "imagingWaitMs": 45.5,
+          "recomparedCells": 250786,
+          "reused": false,
+          "paintMs": 19.2
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "冷开 1.35s 内看到缝边与区间",
+      "pass": true,
+      "detail": "{\"coldOpenMs\":1184,\"limitMs\":1350,\"frame\":{\"ok\":true,\"elapsedMs\":737,\"paint\":\"A:正:0\",\"design\":\"A\",\"face\":\"front\",\"move\":0,\"readyRows\":1005}}"
+    },
+    {
+      "name": "冷开首帧已成像且画布尺寸为 576×420",
+      "pass": true,
+      "detail": "{\"design\":\"A\",\"face\":\"front\",\"move\":0,\"readyRows\":1005,\"pendingOnly\":false,\"bandCount\":25,\"painted\":true,\"startedAt\":431,\"firstReadyMs\":197.5,\"pictures\":1,\"phases\":[{\"phase\":\"cold-open\",\"design\":\"A\",\"face\":\"front\",\"move\":0,\"imagingWaitMs\":197.5,\"recomparedCells\":250786,\"reused\":false,\"paintMs\":55,\"at\":628.6000000000931}]}"
+    },
+    {
+      "name": "A+4 错纱段被缺证带切开且缝尾缺证独立成段",
+      "pass": true,
+      "detail": "[{\"kind\":\"mismatch\",\"start\":340,\"end\":359},{\"kind\":\"pending\",\"start\":360,\"end\":374},{\"kind\":\"mismatch\",\"start\":375,\"end\":391},{\"kind\":\"pending\",\"start\":1020,\"end\":1023}]"
+    },
+    {
+      "name": "A+4 画面身份与档位一致",
+      "pass": true,
+      "detail": "{\"framePlus4\":{\"ok\":true,\"elapsedMs\":36,\"paint\":\"A:正:4\",\"design\":\"A\",\"face\":\"front\",\"move\":4,\"readyRows\":1005},\"toPlus4\":{\"elapsedMs\":130,\"ready\":true}}"
+    },
+    {
+      "name": "A+4 存在证据足够的行，签下按钮可用",
+      "pass": true,
+      "detail": "{\"chooseDisabled\":false,\"readyRows\":1005}"
+    },
+    {
+      "name": "试位上探 +5 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":79,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +6 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":65,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +7 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":85,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +8 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":84,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +9 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":79,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +10 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":58,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +11 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":62,\"ready\":true}"
+    },
+    {
+      "name": "试位上探 +12 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":69,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +11 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":74,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +10 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":84,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +9 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":80,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +8 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":91,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +7 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":63,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +6 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":50,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +5 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":47,\"ready\":true}"
+    },
+    {
+      "name": "试位回退 +4 在 250ms 内跟上",
+      "pass": true,
+      "detail": "{\"elapsedMs\":42,\"ready\":true}"
+    },
+    {
+      "name": "往返结束后回到 +4 且区间仍是切开的两段错纱",
+      "pass": true,
+      "detail": "{\"ok\":true,\"elapsedMs\":20,\"paint\":\"A:正:4\",\"design\":\"A\",\"face\":\"front\",\"move\":4,\"readyRows\":1005}"
+    },
+    {
+      "name": "翻面后 1.35s 内看到对应缝边与区间",
+      "pass": true,
+      "detail": "{\"flipMs\":337,\"flipFrame\":{\"ok\":true,\"elapsedMs\":69,\"paint\":\"A:反:4\",\"design\":\"A\",\"face\":\"back\",\"move\":4,\"readyRows\":1005}}"
+    },
+    {
+      "name": "换批后 1.35s 内看到新批次缝边与区间",
+      "pass": true,
+      "detail": "{\"switchMs\":274,\"switchFrameB\":{\"ok\":true,\"elapsedMs\":65,\"paint\":\"B:反:4\",\"design\":\"B\",\"face\":\"back\",\"move\":4,\"readyRows\":857}}"
+    },
+    {
+      "name": "B-7 缝头缺证 0–166 后接错纱 167–1023",
+      "pass": true,
+      "detail": "[{\"kind\":\"pending\",\"start\":0,\"end\":166},{\"kind\":\"mismatch\",\"start\":167,\"end\":1023}]"
+    },
+    {
+      "name": "C 幅全段待核：唯一区间为缺证 0–1023",
+      "pass": true,
+      "detail": "{\"frameC\":{\"ok\":true,\"elapsedMs\":62,\"paint\":\"C:正:-7\",\"design\":\"C\",\"face\":\"front\",\"move\":-7,\"readyRows\":0},\"bandsC\":[{\"kind\":\"pending\",\"start\":0,\"end\":1023}]}"
+    },
+    {
+      "name": "C 幅无证据足够行，签下按钮禁用且状态提示待核",
+      "pass": true,
+      "detail": "{\"chooseDisabledC\":true,\"statusText\":\"档位 -7 · 可比 112922 · 错格 0 · 全段待核（无证据足够的行，不能签下）\"}"
+    },
+    {
+      "name": "签下当前接缝：localStorage 记录批次/朝向/位移/区间",
+      "pass": true,
+      "detail": "[{\"id\":\"1fcdbf00-8bde-46fe-8224-f50f4e78970e\",\"design\":\"A\",\"face\":\"front\",\"move\":4,\"compared\":250786,\"errors\":0,\"readyRows\":1005,\"bands\":[{\"kind\":\"mismatch\",\"start\":340,\"end\":359},{\"kind\":\"pending\",\"start\":360,\"end\":374},{\"kind\":\"mismatch\",\"start\":375,\"end\":391},{\"kind\":\"pending\",\"start\":1020,\"end\":1023}],\"signedAt\":1796977560931}]"
+    },
+    {
+      "name": "签下后展示回执",
+      "pass": true,
+      "detail": "{\"design\":\"A\",\"face\":\"front\",\"mark\":{\"move\":4,\"bands\":[{\"kind\":\"mismatch\",\"start\":340,\"end\":359},{\"kind\":\"pending\",\"start\":360,\"end\":374},{\"kind\":\"mismatch\",\"start\":375,\"end\":391},{\"kind\":\"pending\",\"start\":1020,\"end\":1023}]}}"
+    },
+    {
+      "name": "查看已签按批次/朝向/位移找回原有区间",
+      "pass": true,
+      "detail": "{\"restoredFrame\":{\"ok\":true,\"elapsedMs\":61,\"paint\":\"A:正:4\",\"design\":\"A\",\"face\":\"front\",\"move\":4,\"readyRows\":1005},\"restoredBands\":[{\"kind\":\"mismatch\",\"start\":340,\"end\":359},{\"kind\":\"pending\",\"start\":360,\"end\":374},{\"kind\":\"mismatch\",\"start\":375,\"end\":391},{\"kind\":\"pending\",\"start\":1020,\"end\":1023}]}"
+    },
+    {
+      "name": "已签接缝历史列表有 1 条且带批次/朝向/位移数据",
+      "pass": true,
+      "detail": "{\"historyItems\":1}"
+    },
+    {
+      "name": "冷开阶段记录了成像等待与重新比对格数（首次真实比对）",
+      "pass": true,
+      "detail": "[{\"design\":\"A\",\"face\":\"front\",\"move\":0,\"imagingWaitMs\":197.5,\"recomparedCells\":250786,\"reused\":false,\"paintMs\":55}]"
+    },
+    {
+      "name": "八档往返共记录 16 次试位指标",
+      "pass": true,
+      "detail": "{\"count\":16}"
+    },
+    {
+      "name": "试位阶段页面时钟成像等待全部 ≤250ms",
+      "pass": true,
+      "detail": "{\"maxTrialWait\":62.4}"
+    },
+    {
+      "name": "试位重新比对格数已逐档记录（命中缓存记 0）",
+      "pass": true,
+      "detail": "{\"trialRecompared\":497863,\"cacheHits\":14,\"liveComputed\":2}"
+    },
+    {
+      "name": "翻面/换批阶段均记录成像等待",
+      "pass": true,
+      "detail": "{\"flipCount\":3,\"switchCount\":5}"
+    },
+    {
+      "name": "全程无未捕获页面错误或 console.error",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "allPass": true
+}
